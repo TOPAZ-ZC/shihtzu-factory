@@ -474,8 +474,10 @@ footer ul a:hover{opacity:1; color:var(--peach-2)}
       <textarea name="message" placeholder="Tell us about your home, who's in it, and the kind of dog you're imagining." maxlength="5000" required></textarea>
       <!-- Honeypot: bots fill every field; humans never see this -->
       <input name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;height:0;width:0;opacity:0;pointer-events:none">
-      <button class="btn" type="submit" id="contactSubmit">Send →</button>
-      <p id="contactStatus" hidden style="margin:14px 0 0;font-size:14px;line-height:1.5"></p>
+      <div id="contactVerification" data-sitekey="0x4AAAAAAGBRk6C4zQHz0XkB" aria-label="Human verification"></div>
+      <p id="contactVerificationStatus" role="status" aria-live="polite" style="margin:8px 0;font-size:14px;line-height:1.5">Checking your browser…</p>
+      <button class="btn" type="submit" id="contactSubmit" disabled>Send →</button>
+      <p id="contactStatus" role="status" aria-live="polite" hidden style="margin:14px 0 0;font-size:14px;line-height:1.5"></p>
     </form>
   </div>
 </section>
@@ -721,39 +723,8 @@ footer ul a:hover{opacity:1; color:var(--peach-2)}
     onScroll();
   })();
 
-  // Contact form → POST to api.shihtzufactory.com/api/contact (Resend → shihtzufactory@gmail.com)
-  (function(){
-    const form = document.getElementById('contactForm');
-    if (!form) return;
-    const status = document.getElementById('contactStatus');
-    const btn = document.getElementById('contactSubmit');
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      const original = btn.textContent;
-      btn.disabled = true; btn.textContent = 'Sending…';
-      status.hidden = true;
-      try {
-        const data = Object.fromEntries(new FormData(form).entries());
-        const r = await fetch('https://api.shihtzufactory.com/api/contact', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(data),
-        });
-        const j = await r.json().catch(() => ({}));
-        if (!r.ok) throw new Error(j.error || ('HTTP ' + r.status));
-        status.textContent = 'Thanks — we got your note and will write you back. (Closed Sabbath sundown Fri – sundown Sat.)';
-        status.style.color = 'var(--cocoa)';
-        status.hidden = false;
-        form.reset();
-      } catch (err) {
-        status.textContent = 'Something went wrong sending that. Please text us at (325) 260-7882 instead.';
-        status.style.color = 'var(--warn)';
-        status.hidden = false;
-      } finally {
-        btn.disabled = false; btn.textContent = original;
-      }
-    });
-  })();
 </script>
+<script src="contact-form.js"></script>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=onContactTurnstileReady&amp;render=explicit" async defer onerror="onContactTurnstileError()"></script>
 </body>
 </html>
