@@ -117,5 +117,22 @@
     ],
     "payment_link": "https://paypal.me/NancyMcCullough?locale.x=en_US&country.x=US",
     "photo": "photos/img_1839_yqfl7hd5.jpeg"
+  },
+  {
+    "id": "cannoli-st2a",
+    "name": "Cannoli",
+    "sex": "male",
+    "coat": "Chocolate cream",
+    "weight": "7.5",
+    "registration": "Ckc",
+    "status": "available",
+    "price": 2500,
+    "deposit": 500,
+    "description": "",
+    "photos": [
+      "photos/img_1747_ysr2hnyv.jpeg"
+    ],
+    "payment_link": "https://paypal.me/NancyMcCullough?locale.x=en_US&country.x=US",
+    "photo": "photos/img_1747_ysr2hnyv.jpeg"
   }
 ]
