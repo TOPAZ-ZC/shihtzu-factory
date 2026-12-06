@@ -145,7 +145,8 @@
     "weight": "7.5",
     "registration": "Ckc",
     "status": "available",
-    "price": 2500,
+    "price": 3000,
+    "ckc_price": 2500,
     "deposit": 500,
     "description": "",
     "photos": [
