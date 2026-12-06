@@ -107,9 +107,10 @@
     "sex": "female",
     "coat": "",
     "weight": "",
-    "registration": "AKC",
+    "registration": "CKC/ AKC option",
     "status": "available",
     "price": 3500,
+    "ckc_price": 3000,
     "deposit": 500,
     "description": "",
     "photos": [
