@@ -27,25 +27,6 @@
     "photo": "photos/tippy_star_1333_2kyxs21a.jpg"
   },
   {
-    "id": "gucci-f28m",
-    "name": "Gucci",
-    "sex": "female",
-    "coat": "Chocolate",
-    "weight": "7",
-    "registration": "CKC or AKC option",
-    "status": "on_hold",
-    "price": 3500,
-    "ckc_price": 2500,
-    "deposit": 500,
-    "description": "Gucci has tiny button nose and large expressive eyes. She is a very sweet girl just like her mother. She is charting to be very small. She is from our smallest couple. She is listed with CKC registration at 2500, but Akc is available for an additional fee anytime within the first year.",
-    "photos": [
-      "photos/download_xyyw8m97.jpg",
-      "photos/download_xz4jyhha.jpg"
-    ],
-    "payment_link": "https://paypal.me/NancyMcCullough?locale.x=en_US&country.x=US",
-    "photo": "photos/download_xyyw8m97.jpg"
-  },
-  {
     "id": "cricket-oxu4",
     "name": "Cricket",
     "sex": "male",
