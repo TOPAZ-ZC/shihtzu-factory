@@ -109,11 +109,12 @@
     "weight": "",
     "registration": "AKC",
     "status": "available",
-    "price": 0,
+    "price": 3500,
     "deposit": 500,
     "description": "",
     "photos": [
-      "photos/img_1839_yqfl7hd5.jpeg"
+      "photos/img_1839_yqfl7hd5.jpeg",
+      "photos/img_1841_zlfucbq7.jpeg"
     ],
     "payment_link": "https://paypal.me/NancyMcCullough?locale.x=en_US&country.x=US",
     "photo": "photos/img_1839_yqfl7hd5.jpeg"
