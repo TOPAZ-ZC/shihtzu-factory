@@ -149,5 +149,26 @@
     ],
     "payment_link": "https://paypal.me/NancyMcCullough?locale.x=en_US&country.x=US",
     "photo": "photos/img_1747_ysr2hnyv.jpeg"
+  },
+  {
+    "id": "sparkle-w182",
+    "name": "Sparkle",
+    "sex": "female",
+    "coat": "Dark chocolate",
+    "weight": "6-7 pounds",
+    "registration": "AKC",
+    "status": "available",
+    "price": 3000,
+    "ckc_price": 3500,
+    "deposit": 500,
+    "description": "This little baby is almost 6 weeks and still a little hesitant to be away from mom\nBut first photos",
+    "photos": [
+      "photos/img_2155_bvxrdz2b.jpeg",
+      "photos/img_2147_bvxuggdn.jpeg",
+      "photos/img_2146_bvxxn3yp.jpeg",
+      "photos/img_2145_bvy1147e.jpeg"
+    ],
+    "payment_link": "https://paypal.me/NancyMcCullough?locale.x=en_US&country.x=US",
+    "photo": "photos/img_2155_bvxrdz2b.jpeg"
   }
 ]
