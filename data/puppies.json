@@ -173,5 +173,25 @@
     ],
     "payment_link": "https://paypal.me/NancyMcCullough?locale.x=en_US&country.x=US",
     "photo": "photos/img_2155_bvxrdz2b.jpeg"
+  },
+  {
+    "id": "carmella-2qgz",
+    "name": "Carmella",
+    "sex": "female",
+    "coat": "Chocolate cream",
+    "weight": "6-7 pounds",
+    "registration": "AKC",
+    "status": "available",
+    "price": 3000,
+    "ckc_price": 2500,
+    "deposit": 500,
+    "description": "The spicy one of the litter \nBright twinkling green eyes and beautiful cream color coat.  She’s gonna be a beauty",
+    "photos": [
+      "photos/img_1943_c2nmvjuf.jpeg",
+      "photos/img_1941_c2nq4qai.jpeg",
+      "photos/img_1940_c2nt9nrn.jpeg"
+    ],
+    "payment_link": "https://paypal.me/NancyMcCullough?locale.x=en_US&country.x=US",
+    "photo": "photos/img_1943_c2nmvjuf.jpeg"
   }
 ]
