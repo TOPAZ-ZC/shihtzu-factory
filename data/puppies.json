@@ -158,15 +158,18 @@
     "weight": "6-7 pounds",
     "registration": "AKC",
     "status": "available",
-    "price": 3000,
-    "ckc_price": 3500,
+    "price": 3500,
+    "ckc_price": 3000,
     "deposit": 500,
     "description": "This little baby is almost 6 weeks and still a little hesitant to be away from mom\nBut first photos",
     "photos": [
       "photos/img_2155_bvxrdz2b.jpeg",
       "photos/img_2147_bvxuggdn.jpeg",
       "photos/img_2146_bvxxn3yp.jpeg",
-      "photos/img_2145_bvy1147e.jpeg"
+      "photos/img_2145_bvy1147e.jpeg",
+      "photos/img_2142_by9a8tgv.jpeg",
+      "photos/img_2141_by9da8qv.jpeg",
+      "photos/img_2140_by9gg44z.jpeg"
     ],
     "payment_link": "https://paypal.me/NancyMcCullough?locale.x=en_US&country.x=US",
     "photo": "photos/img_2155_bvxrdz2b.jpeg"
